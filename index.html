@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hafiz Ikhsan Maulanna | Portfolio</title>
+<meta name="description" content="Portfolio Hafiz Ikhsan Maulanna, siswa SMK Teknik Komputer dan Jaringan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light')}catch(e){}</script>
+</head>
+<body>
+<div class="loader" id="loader" aria-hidden="true"><div class="lights"><i></i><i></i><i></i><i></i><i></i></div><p>Lights out</p></div>
+<div class="progress" id="progress"></div>
+<div class="cursor" id="cursor"></div>
+
+<header class="nav" id="nav">
+  <a href="#home" class="logo" aria-label="Beranda">HIM</a>
+  <nav id="menu" aria-label="Menu utama">
+    <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a>
+  </nav>
+  <button class="icon-btn" id="theme" aria-label="Ganti tema"><i data-lucide="moon"></i></button>
+  <button class="icon-btn burger" id="burger" aria-label="Buka menu" aria-expanded="false"><i data-lucide="menu"></i></button>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <span class="bignum" data-parallax="0.15" aria-hidden="true">07</span>
+  <div class="wrap hero-grid">
+    <div class="hero-text">
+      <p class="tag">Siswa SMK Teknik Komputer dan Jaringan</p>
+      <h1>Hafiz Ikhsan<br>Maulanna</h1>
+      <h2>Stabil di setiap tikungan jaringan.</h2>
+      <p class="lead">Siswa SMK yang belajar mengonfigurasi ONT dan Mikrotik, dengan semangat Formula 1 dan tujuan kuliah di bidang teknologi informasi.</p>
+      <div class="actions">
+        <a href="#projects" class="btn">Explore My Portfolio</a>
+        <a href="assets/cv/CV-Hafiz-Ikhsan-Maulanna.pdf" download class="btn ghost"><i data-lucide="download"></i>Download CV</a>
+      </div>
+    </div>
+    <figure class="photo" data-parallax="-0.05">
+      <span class="ph">HIM</span>
+      <img src="assets/images/profile.jpg" alt="Foto Hafiz Ikhsan Maulanna" width="480" height="600">
+      <figcaption>Pit wall: ganti foto di assets/images/profile.jpg</figcaption>
+    </figure>
+  </div>
+  <div class="wrap stats">
+    <div><b data-count="2">0</b><span>Perangkat jaringan dikuasai</span></div>
+    <div><b data-count="3">0</b><span>Soft skill utama</span></div>
+    <div><b data-count="1">0</b><span>Tim favorit: Ferrari</span></div>
+  </div>
+  <div class="flagline" aria-hidden="true"></div>
+</section>
+
+<section id="about" class="sec">
+  <div class="wrap about">
+    <h2 class="title reveal">Tentang saya</h2>
+    <div class="about-main reveal">
+      <p>Saya Hafiz Ikhsan Maulanna, siswa SMK jurusan Teknik Komputer dan Jaringan. Saya menyukai olahraga Formula 1 dan semua hal di sekitarnya, terutama Ferrari. Saat ini saya mendalami teknologi jaringan informasi dan belajar Microsoft Word.</p>
+      <p>Tujuan saya melanjutkan pendidikan di bidang teknologi informasi di universitas impian.</p>
+    </div>
+    <ul class="facts reveal">
+      <li><i data-lucide="graduation-cap"></i><div><b>Jurusan</b>Teknik Komputer dan Jaringan</div></li>
+      <li><i data-lucide="target"></i><div><b>Tujuan</b>Kuliah di bidang teknologi informasi</div></li>
+      <li><i data-lucide="book-open"></i><div><b>Sedang dipelajari</b>Jaringan informasi dan Microsoft Word</div></li>
+      <li><i data-lucide="flag"></i><div><b>Minat</b>Formula 1, terutama Ferrari</div></li>
+      <li><i data-lucide="smile"></i><div><b>Karakter</b>Ramah, sopan, santun, dan semangat belajar hal baru</div></li>
+    </ul>
+  </div>
+</section>
+
+<section id="skills" class="sec alt">
+  <div class="wrap">
+    <h2 class="title reveal">Skills</h2>
+    <div class="skills">
+      <div class="tech reveal">
+        <h3>Technical skills</h3>
+        <div class="bar" data-level="80"><span><i data-lucide="router"></i>Konfigurasi Mikrotik</span><em></em></div>
+        <div class="bar" data-level="80"><span><i data-lucide="network"></i>Konfigurasi ONT</span><em></em></div>
+        <div class="bar" data-level="70"><span><i data-lucide="wrench"></i>Troubleshooting jaringan</span><em></em></div>
+        <div class="bar" data-level="65"><span><i data-lucide="file-text"></i>Microsoft Word</span><em></em></div>
+        <p class="note">Ubah angka data-level di index.html sesuai kemampuan sebenarnya.</p>
+      </div>
+      <div class="soft reveal">
+        <h3>Soft skills</h3>
+        <div class="chip"><i data-lucide="smile"></i>Ramah</div>
+        <div class="chip"><i data-lucide="handshake"></i>Sopan santun</div>
+        <div class="chip"><i data-lucide="shield-check"></i>Jujur</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="projects" class="sec">
+  <div class="wrap">
+    <h2 class="title reveal">Projects</h2>
+    <div class="filters reveal" role="group" aria-label="Filter proyek">
+      <button class="on" data-f="all">All</button><button data-f="web">Web Development</button><button data-f="net">Networking</button><button data-f="other">Other</button>
+    </div>
+    <div class="grid" id="grid">
+      <article class="card wide" data-cat="net"><div class="thumb"><i data-lucide="router"></i></div><div class="body"><h3>Konfigurasi Mikrotik (contoh)</h3><p>Placeholder: ganti dengan proyek jaringan milikmu.</p><small>Mikrotik, Winbox</small><button class="link" data-open>Detail</button></div></article>
+      <article class="card" data-cat="web"><div class="thumb"><i data-lucide="code"></i></div><div class="body"><h3>Website sekolah (contoh)</h3><p>Placeholder: ganti dengan proyek web milikmu.</p><small>HTML, CSS, JavaScript</small><button class="link" data-open>Detail</button></div></article>
+      <article class="card" data-cat="net"><div class="thumb"><i data-lucide="network"></i></div><div class="body"><h3>Setting ONT (contoh)</h3><p>Placeholder: ganti dengan dokumentasi pekerjaanmu.</p><small>ONT, WiFi</small><button class="link" data-open>Detail</button></div></article>
+      <article class="card wide" data-cat="other"><div class="thumb"><i data-lucide="file-text"></i></div><div class="body"><h3>Dokumen Microsoft Word (contoh)</h3><p>Placeholder: ganti dengan karya dokumenmu.</p><small>Microsoft Word</small><button class="link" data-open>Detail</button></div></article>
+    </div>
+  </div>
+</section>
+
+<section id="experience" class="sec dark">
+  <div class="wrap">
+    <h2 class="title reveal">Experience</h2>
+    <ol class="track">
+      <li class="reveal"><time>2026</time><h3>Net IT System</h3><b>Teknisi Jaringan dan Instalasi</b><p>Melakukan pemasangan jaringan internet menggunakan kabel fiber optik.</p></li>
+      <li class="reveal"><time>2024 - 2025</time><h3>Osis SMK Yadika Tanjungsari</h3><b>Anggota</b><p>Ikut dalam kepanitiaan acara Hari Guru 2024.</p></li>
+      <li class="reveal"><time>2025</time><h3>HUT RI ke 80</h3><b>Anggota Kepanitiaan Karang Taruna</b><p></p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="contact" class="sec alt">
+  <div class="wrap contact">
+    <div class="reveal">
+      <h2 class="title">Contact</h2>
+      <p class="lead">Ada pertanyaan atau ingin berkolaborasi? Kirim pesan.</p>
+      <p class="mail"><i data-lucide="mail"></i><span id="email">hafizikhsan228@gmail.com</span><button class="icon-btn" id="copy" aria-label="Salin email"><i data-lucide="copy"></i></button></p>
+      <p class="mail"><i data-lucide="map-pin"></i>Indonesia</p>
+      <div class="social">
+        <a href="https://www.instagram.com/hapeace10?bqrl=aW5kNGlueXYydG1y" target="_blank" rel="noopener" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+        <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub"><i data-lucide="github"></i></a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+      </div>
+    </div>
+    <form id="form" class="reveal" novalidate>
+      <label>Nama<input name="name" autocomplete="name"><small></small></label>
+      <label>Email<input name="email" type="email" autocomplete="email"><small></small></label>
+      <label>Pesan<textarea name="msg" rows="5"></textarea><small></small></label>
+      <button class="btn" type="submit"><i data-lucide="send"></i>Kirim pesan</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="flagline" aria-hidden="true"></div>
+  <div class="wrap foot-in">
+    <p>&copy; <span id="year"></span> Hafiz Ikhsan Maulanna</p>
+    <div class="social">
+      <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+      <a href="https://github.com/" target="_blank" rel="noopener" aria-label="GitHub"><i data-lucide="github"></i></a>
+      <a href="https://www.linkedin.com/" target="_blank" rel="noopener" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+    </div>
+  </div>
+</footer>
+
+<button class="top" id="top" aria-label="Kembali ke atas"><i data-lucide="arrow-up"></i></button>
+<dialog id="dlg"><button class="icon-btn x" id="close" aria-label="Tutup"><i data-lucide="x"></i></button><h3></h3><p></p><small></small></dialog>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="https://unpkg.com/lucide@0.383.0/dist/umd/lucide.min.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
